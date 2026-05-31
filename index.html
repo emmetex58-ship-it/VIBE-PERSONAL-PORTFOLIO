@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frontend Developer Portfolio - YOUR NAME">
+  <title>EMMANUEL EZEAKO | Frontend Developer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">EMMANUEL EZEAKO</a>
+      
+      <!-- Mobile nav toggle using checkbox hack -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <span></span>
+      </label>
+      
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1>EMMANUEL EZEAKO</h1>
+        <h2>Frontend Developer</h2>
+        <p>I build fast, accessible, and visually striking web experiences with modern CSS and JavaScript.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#" class="btn btn-outline">Download CV</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./images/Gemini_Generated_Image_gnuyawgnuyawgnuy (1).png" alt="Profile photo of YOUR NAME" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <div class="container about-container">
+      <div class="about-image">
+        <img src="./images/PERSONAL1.jpg" alt="Developer workspace illustration" loading="lazy">
+      </div>
+      <div class="about-content">
+        <h2 class="section-title">About Me</h2>
+        <p>I'm a frontend developer with 4+ years building responsive web apps for startups and agencies. I focus on clean code, performance, and pixel-perfect UI.</p>
+        <p>My goal is to bridge design and engineering—creating interfaces that are intuitive, fast, and delightful to use.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">30+</span>
+            <span class="stat-label">Clients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title text-center">Skills & Expertise</h2>
+      <div class="skills-grid">
+        
+        <div class="skill-card">
+          <h3>HTML5</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 95%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>CSS3</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>React</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>UI/UX Design</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 75%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Responsive Design</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 95%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Git & GitHub</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title text-center">Featured Projects</h2>
+      <div class="projects-grid">
+        
+        <article class="project-card">
+          <div class="project-image">
+            <img src="./images/project 1.jpg" alt="E-commerce dashboard project" loading="lazy">
+          </div>
+          <div class="project-content">
+            <h3>E-commerce Dashboard</h3>
+            <p>A responsive admin dashboard with data visualization and dark mode support.</p>
+            <p class="tech-stack">React • Tailwind • Chart.js</p>
+            <a href="#" class="btn btn-small">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="./images/project2.jpg" alt="Portfolio website project" loading="lazy">
+          </div>
+          <div class="project-content">
+            <h3>Creative Portfolio</h3>
+            <p>Minimal portfolio site with smooth scroll animations and glassmorphism effects.</p>
+            <p class="tech-stack">HTML5 • CSS3 • GSAP</p>
+            <a href="#" class="btn btn-small">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="./images/PERSONAL1.jpg" alt="Task management app project" loading="lazy">
+          </div>
+          <div class="project-content">
+            <h3>Task Manager App</h3>
+            <p>Drag-and-drop task management app with local storage and offline support.</p>
+            <p class="tech-stack">Vanilla JS • CSS Grid • PWA</p>
+            <a href="#" class="btn btn-small">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="./images/project3.jpg" alt="Landing page project" loading="lazy">
+          </div>
+          <div class="project-content">
+            <h3>SaaS Landing Page</h3>
+            <p>High-converting landing page with A/B tested layouts and optimized performance.</p>
+            <p class="tech-stack">Next.js • Framer Motion</p>
+            <a href="#" class="btn btn-small">View Project</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <div class="container contact-container">
+      <div class="contact-info">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Have a project in mind? Let's build something amazing together.</p>
+        <div class="social-links">
+         <a href="https://www.linkedin.com/in/emmanuel-ezeako-b23552172?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin-in"></i></a>
+         <a href="https://github.com/emmetex58-ship-it"><i class="fa-brands fa-github-alt"></i></a>
+         <a href="https://github.com/emmetex58-ship-it"> <i class="fa-brands fa-twitter"></i></a>
+         <a href="mailto:emmetex58.com"?subject=Project Inquiry&body=Hi Emmanuel, I'd like to chat about...><i class="fa-solid fa-envelope"></i>emmetex58@gmail.com</a>
+        </div>
+      </div>
+      
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="copyright">© 2026 YOUR NAME. All Rights Reserved.</p>
+     <div class="footer-socials">
+       <a href="https://github.com/emmetex58-ship-it"><i class="fa-brands fa-facebook-f"></i></a>
+       <a href="https://github.com/emmetex58-ship-it"><i class="fa-brands fa-linkedin-in"></i></a>
+       <a href="https://github.com/emmetex58-ship-it"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
